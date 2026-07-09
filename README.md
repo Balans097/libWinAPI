@@ -10,7 +10,7 @@ A complete, type-safe Windows API wrapper for Nim, optimized for **Windows 10/11
 - ⚡ **Low-level access** – Direct wrappers for `user32`, `gdi32`, `kernel32`, `comctl32`, `dwmapi`, `uxtheme`, `shell32`, `ws2_32`, `ntdll`, and more.
 - 🧹 **Clean calling style** – `functionName(arg1, arg2)` (no dot notation). All public symbols are exported.
 
-## How it looks on Fedora Linux
+## How it looks on Windows 11
 
 ![How it looks on Windows 11](./screenshots/Screen_1.png)
 
